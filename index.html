@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja rozbudowana strona</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="moj-header">
+    <!-- Górny pasek: kontakt i social media -->
+    <div class="moj-top-bar">
+        <div class="moj-container moj-top-bar-content">
+            <div class="moj-contact">
+                <a href="tel:+48123456789">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 512 512"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
+                    +48 123 456 789
+                </a>
+                <a href="mailto:kontakt@twojafirma.pl">
+                    <svg width="15" height="15" fill="currentColor" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
+                    kontakt@twojafirma.pl
+                </a>
+            </div>
+            <div class="moj-social">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 576 512"><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Główny pasek: logo i menu -->
+    <div class="moj-main-nav">
+        <div class="moj-container moj-nav-content">
+            <a href="index.html" class="moj-logo">
+                <img src="logo skoki kielce.png" alt="Logo firmy">
+            </a>
+
+            <!-- Przycisk menu mobilnego -->
+            <button class="moj-hamburger" id="hamburger-btn" aria-label="Otwórz menu">
+                <svg width="24" height="24" fill="currentColor" viewBox="0 0 448 512"><path d="M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z"/></svg>
+            </button>
+
+            <nav class="moj-nav" id="nav-menu">
+                <ul class="moj-menu">
+                    <li><a href="#o-mnie">O nas</a></li>
+                    <li><a href="#galeria">Oferta</a></li>
+                    <li><a href="#">Aktualności</a></li>
+                    <li><a href="#">Bezpieczeństwo</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="video-box">
+    <!-- Film w tle -->
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="film main page.mp4" type="video/mp4">
+        Twoja przeglądarka nie obsługuje wideo.
+    </video>
+
+    <!-- Ciemna nakładka, żeby tekst był dobrze widoczny -->
+    <div class="video-overlay"></div>
+
+    <!-- Treść wyświetlana na filmie -->
+    <div class="video-content">
+        <h1>Witaj na naszej stronie</h1>
+        <p>Odkryj naszą ofertę i przekonaj się sam.</p>
+        
+    </div>
+</section>
+
+    <section id="galeria" class="sekcja-galerii">
+        <h2>Nasza Galeria</h2>
+        <div class="karuzela-wrapper">
+            <button class="strzalka lewa" onclick="przesunGaleria(-1)" aria-label="Poprzednie zdjęcie">❮</button>
+            <div class="galeria-kontener" id="galeriaKontener">    
+                <div class="karta">
+                    <img src="img1.jpeg" alt="Opis zdjęcia 1">
+                    <p>Zdjęcie 1</p>
+                </div>
+                <div class="karta">
+                    <img src="img1.jpeg" alt="Opis zdjęcia 2">
+                    <p>Wyróżnione zdjęcie</p>
+                </div>
+                <div class="karta">
+                    <img src="img1.jpeg" alt="Opis zdjęcia 3">
+                    <p>Zdjęcie 3</p>
+                </div>
+                <div class="karta">
+                    <img src="img1.jpeg" alt="Opis zdjęcia 4">
+                    <p>Zdjęcie 4</p>
+                </div>
+            </div>
+            <button class="strzalka prawa" onclick="przesunGaleria(1)" aria-label="Następne zdjęcie">❯</button>
+        </div>
+    </section>
+
+    <div class="video-container">
+        <iframe 
+            src="https://youtube.com"
+            title="Kurs spadochronowy Kielce maj 2026" 
+            frameborder="1" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+    </div>
+   
+</main>
+
+<section class="sekcja-statystyki">
+    <div class="statystyki-grid">
+        
+        <!-- Kafelek 1 -->
+        <div class="statystyka-item">
+            <div class="statystyka-ikona">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-3.5 7c.83 0 1.5.67 1.5 1.5H8.5C8.5 9.67 9.17 9 8.5 9zm7 0c.83 0 1.5.67 1.5 1.5h-1.5c0-.83.67-1.5 0-1.5zm-3.5 8.5c-2.33 0-4.31-1.46-5.11-3.5h10.22c-.8 2.04-2.78 3.5-5.11 3.5z"/>
+                </svg>
+            </div>
+            <div class="statystyka-tekst">
+                <span class="statystyka-tytul">Ilość zadowolonych kursantów</span>
+                <strong class="statystyka-wartosc">&gt; 1000</strong>
+            </div>
+        </div>
+
+        <!-- Kafelek 2 -->
+        <div class="statystyka-item">
+            <div class="statystyka-ikona">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                    <path d="M14.4 6L14 4H5v17h2v-7h5.6l.4 2h7V6h-5.6zm3.6 8h-3.36l-.4-2H7V6h5.36l.4 2H18v6z"/>
+                </svg>
+            </div>
+            <div class="statystyka-tekst">
+                <span class="statystyka-tytul">Prędkość lotu</span>
+                <strong class="statystyka-wartosc">nawet 200 km/h</strong>
+            </div>
+        </div>
+
+        <!-- Kafelek 3 -->
+        <div class="statystyka-item">
+            <div class="statystyka-ikona">
+                <svg viewBox="0 0 24 24" width="48" height="48" fill="currentColor">
+                    <path d="M12 2C7.03 2 3 6.03 3 11h1.5l6.5 7.5V21h2v-2.5L19.5 11H21c0-4.97-4.03-9-9-9zm-5.9 7c.64-2.57 2.86-4.53 5.55-4.92L9.2 9H6.1zm4.65 0L12 4.38 13.25 9h-2.5zm1.25 7.3L7.25 11h2.4l2.35 5.3zm.75 0L15.1 11h2.4l-4.75 5.3zM14.8 9l-2.45-4.92c2.69.39 4.91 2.35 5.55 4.92h-3.1z"/>
+                </svg>
+            </div>
+            <div class="statystyka-tekst">
+                <span class="statystyka-tytul">Czas lotu na czaszy</span>
+                <strong class="statystyka-wartosc">5-7 minut</strong>
+            </div>
+        </div>
+
+    </div>
+    <hr class="statystyki-linia">
+</section>
+
+<hr class="linia-oddzielajaca">
+
+<section class="podwojny-box">
+    <!-- Lewa strona: Obraz -->
+    <div class="box-obraz">
+        <img src="img1.jpeg" alt="Samolot na lotnisku">
+    </div>
+
+    <!-- Prawa strona: Opis -->
+    <div class="box-opis">
+        <h2>Witaj w Szkole Spadochronowej Merkury!</h2>
+        <p>Marzysz o lataniu, adrenalina jest Twoim żywiołem, a niebo woła Cię każdego dnia? Dobrze trafiłeś! Szkoła Spadochronowa Merkury to miejsce stworzone z pasji do podniebnych przygód.</p>
+        <a href="oferta.html" class="box-przycisk">Sprawdź naszą ofertę</a>
+    </div>
+</section>
+
+<section class="podwojny-box odwrocony">
+    <!-- Obraz (wyświetli się po prawej stronie) -->
+    <div class="box-obraz">
+        <img src="img1.jpeg" alt="Skok ze spadochronem">
+    </div>
+
+    <!-- Opis (wyświetli się po lewej stronie) -->
+    <div class="box-opis">
+        <h2>Nasza Metoda: SL (Static Line)</h2>
+        <p>Specjalizujemy się w szkoleniu metodą SL (Static Line) - to skoki na linę desantową, idealne dla początkujących skoczków. Dzięki tej metodzie, otwarcie spadochronu następuje automatycznie po opuszczeniu samolotu, co zapewnia maksymalne bezpieczeństwo i komfort psychiczny. Uczymy krok po kroku, abyś mógł cieszyć się każdym momentem w powietrzu.</p>
+        <a href="kontakt.html" class="box-przycisk">Zarezerwuj termin</a>
+    </div>
+</section>
+
+<footer class="moj-footer">
+    <div class="moj-container footer-grid">
+        
+        <!-- Sekcja 1: Firma i Adres -->
+        <div class="footer-col">
+            <h3>FIRMA I ADRES</h3>
+            <ul>
+                <li><strong>„Szkoła Spadochronowa MERKURY”</strong></li>
+                <li>P.P.H.U MK Marek Kaleta</li>
+                <li>NIP: 6571522887</li>
+                <li>ul. Bukowa 3, 26-001 Wola Kopcowa</li>
+            </ul>
+        </div>
+
+        <!-- Sekcja 2: Kontakt -->
+        <div class="footer-col">
+            <h3>KONTAKT</h3>
+            <ul>
+                <li><strong>E-mail:</strong> <a href="mailto:kontakt@mojastrona.pl">kontakt@mojastrona.pl</a></li>
+                <li><strong>Lotnisko:</strong> Masłów / Kielce</li>
+                <li><strong>Telefon:</strong> <a href="tel:+48123123123">+48 123 123 123</a></li>
+            </ul>
+        </div>
+
+        <!-- Sekcja 3: Social Media -->
+        <div class="footer-col">
+            <h3>OBSERWUJ NAS</h3>
+            <p class="footer-desc">Bądź na bieżąco z terminami kursów, filmami ze skoków i aktualnościami.</p>
+            <div class="footer-social">
+                <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg>
+                </a>
+                <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+                    <svg width="20" height="20" fill="currentColor" viewBox="0 0 576 512"><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6-11.4 42.9-11.4 132.3-11.4 132.3s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg>
+                </a>
+                <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                    <svg width="18" height="18" fill="currentColor" viewBox="0 0 448 512"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Dolny pasek z prawami autorskimi -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 Szkoła Spadochronowa MERKURY. Wszelkie prawa zastrzeżone.</p>
+    </div>
+</footer>
+
+<script>
+    // Obsługa menu mobilnego (hamburger)
+    const hamburgerBtn = document.getElementById('hamburger-btn');
+    const navMenu = document.getElementById('nav-menu');
+
+    hamburgerBtn.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+
+    // Obsługa galerii zdjęć
+    let srodkowyIndeks = 1;
+
+    function aktualizujGaleria() {
+        const kontener = document.getElementById('galeriaKontener');
+        const karty = Array.from(kontener.getElementsByClassName('karta'));
+        const ilosc = karty.length;
+
+        if (ilosc === 0) return;
+
+        const lewyIndeks = (srodkowyIndeks - 1 + ilosc) % ilosc;
+        const prawyIndeks = (srodkowyIndeks + 1) % ilosc;
+
+        karty.forEach(karta => {
+            karta.classList.remove('widoczna', 'wyrozniona');
+            karta.style.order = '';
+        });
+
+        karty[lewyIndeks].classList.add('widoczna');
+        karty[lewyIndeks].style.order = '1';
+
+        karty[srodkowyIndeks].classList.add('widoczna', 'wyrozniona');
+        karty[srodkowyIndeks].style.order = '2';
+
+        karty[prawyIndeks].classList.add('widoczna');
+        karty[prawyIndeks].style.order = '3';
+    }
+
+    function przesunGaleria(kierunek) {
+        const karty = document.querySelectorAll('#galeriaKontener .karta');
+        srodkowyIndeks = (srodkowyIndeks + kierunek + karty.length) % karty.length;
+        aktualizujGaleria();
+    }
+
+    aktualizujGaleria();
+</script>
+</body>
+</html>
